@@ -231,40 +231,65 @@ button { font: inherit; cursor: pointer; }
 .about-body .chips { margin-top: 1.25rem; }
 
 /* ---------- Skills ---------- */
+/* ---------- Compact Skills Cards ---------- */
+
 .skill-grid {
   display: grid;
-  gap: 1.1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .8rem;
+  align-items: start;
 }
 
 .skill-card {
-  height: 270px;
-  padding: 1rem;
+  height: 200px;
+  padding: .9rem;
+  min-width: 0;
 }
 
 .skill-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-3px);
 }
 
 .skill-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
   background: var(--grad);
   display: grid;
   place-items: center;
-  margin-bottom: .7rem;
+  margin-bottom: .6rem;
 }
 
 .skill-card h3 {
-  font-size: 1.05rem;
-  margin-bottom: .7rem;
+  font-size: 1rem;
+  margin-bottom: .6rem;
 }
 
-/* Mobile responsive */
+.skill-card .chips {
+  gap: .35rem;
+}
+
+.skill-card .chips li {
+  font-size: .75rem;
+  padding: .25rem .55rem;
+}
+
+/* Tablet */
+@media (min-width: 640px) and (max-width: 959px) {
+  .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
 @media (max-width: 639px) {
+  .skill-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
   .skill-card {
     height: auto;
-    min-height: 200px;
+    min-height: 170px;
   }
 }
 
