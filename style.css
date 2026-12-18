@@ -293,6 +293,10 @@ button { font: inherit; cursor: pointer; }
     min-height: 170px;
   }
 }
+/* Increase only Data & Analytics card height */
+.skill-card:nth-child(3) {
+    height: 270px;
+}
 
 /* ---------- Projects ---------- */
 .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: var(--space-4); }
