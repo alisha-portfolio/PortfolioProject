@@ -231,7 +231,7 @@ button { font: inherit; cursor: pointer; }
 .about-body .chips { margin-top: 1.25rem; }
 
 /* ---------- Skills ---------- */
-/* ---------- Skills ---------- */
+
 .skill-grid {
   display: grid;
   gap: 1.1rem;
@@ -482,4 +482,15 @@ button { font: inherit; cursor: pointer; }
 
 #contact .contact-list a {
   color: #000;
+}
+/* Make all skill cards equal in height */
+.skill-card {
+    height: 270px;
+    padding: 1rem;
+}
+
+/* Make skill tags more compact */
+.skill-card .chips li {
+    font-size: .8rem;
+    padding: .3rem .65rem;
 }
