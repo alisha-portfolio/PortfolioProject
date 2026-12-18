@@ -231,14 +231,14 @@ button { font: inherit; cursor: pointer; }
 .about-body .chips { margin-top: 1.25rem; }
 
 /* ---------- Skills ---------- */
-
 .skill-grid {
   display: grid;
   gap: 1.1rem;
 }
 
 .skill-card {
-  padding: 1.6rem;
+  height: 270px;
+  padding: 1rem;
 }
 
 .skill-card:hover {
@@ -246,18 +246,26 @@ button { font: inherit; cursor: pointer; }
 }
 
 .skill-icon {
-  width: 46px;
-  height: 46px;
-  border-radius: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
   background: var(--grad);
   display: grid;
   place-items: center;
-  margin-bottom: 1rem;
+  margin-bottom: .7rem;
 }
 
 .skill-card h3 {
-  font-size: 1.15rem;
-  margin-bottom: .9rem;
+  font-size: 1.05rem;
+  margin-bottom: .7rem;
+}
+
+/* Mobile responsive */
+@media (max-width: 639px) {
+  .skill-card {
+    height: auto;
+    min-height: 200px;
+  }
 }
 
 /* ---------- Projects ---------- */
@@ -483,14 +491,4 @@ button { font: inherit; cursor: pointer; }
 #contact .contact-list a {
   color: #000;
 }
-/* Make all skill cards equal in height */
-.skill-card {
-    height: 270px;
-    padding: 1rem;
-}
 
-/* Make skill tags more compact */
-.skill-card .chips li {
-    font-size: .8rem;
-    padding: .3rem .65rem;
-}
