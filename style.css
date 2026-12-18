@@ -241,7 +241,7 @@ button { font: inherit; cursor: pointer; }
 }
 
 .skill-card {
-  height: 170px;
+  height: 70px;
   padding: .9rem;
   min-width: 0;
 }
